@@ -1,0 +1,12 @@
+- M2 standoff, 4mm long, brass, hex, *20
+- M2 screws, 1.5mm long, flat head (0.5mm), steel 304, any head type, *24
+- switch opener, low profile gateron
+- pincet to move the small parts
+- perforator, 1mm, 1.5mm, 2mm (to poke round circle in material sheet)
+- cutting mat, A4 size
+- poron gasket (between PCB and switch), very thin
+- silicon sheet, 0.5mm or less
+- sorbathane sheet, 1mm to 0.5mm
+- eva foam, 1mm, white
+- neoprene sheet, 1mm
+- felt sheet, 1mm
